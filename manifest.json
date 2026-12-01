@@ -112475,15 +112475,16 @@
       "totalFiles": 147
     },
     "26.20": {
-      "availableFiles": 33,
+      "availableFiles": 37,
       "manifest": "26.20/manifest.json",
       "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.20",
       "storage": "release",
       "totalFiles": 37
     },
     "26.21": {
-      "availableFiles": 0,
+      "availableFiles": 12,
       "manifest": "26.21/manifest.json",
+      "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.21",
       "storage": "release",
       "totalFiles": 122
     },
