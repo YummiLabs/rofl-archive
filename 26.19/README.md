@@ -1,6 +1,6 @@
 # ROFL 26.19
 
-Storage: **release** · 36/147 files available.
+Storage: **release** · 147/147 files available.
 
 [Patch manifest](manifest.json)
 
