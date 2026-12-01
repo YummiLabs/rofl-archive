@@ -75540,7 +75540,7 @@
       "totalFiles": 0
     },
     "26.19": {
-      "availableFiles": 24,
+      "availableFiles": 36,
       "manifest": "26.19/manifest.json",
       "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.19",
       "storage": "release",

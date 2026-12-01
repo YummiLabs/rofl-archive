@@ -1,5 +1,5 @@
 {
-  "availableFiles": 24,
+  "availableFiles": 36,
   "files": {
     "KR-8402603126.rofl": {
       "filename": "KR-8402603126.rofl",
@@ -32682,8 +32682,10 @@
       "sha256": "281895e9c41729df387aff08ff06b863c94d4a4e4bb4f7c53adc220924064902",
       "size": 3210680,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818824671",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8407422171.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -34317,8 +34319,10 @@
       "sha256": "393ff57babe153d0acccffe85bec9525c68b3ce856d105e8a8fadde9f35d0444",
       "size": 5431695,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818828657",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8407463051.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -37849,8 +37853,10 @@
       "sha256": "2c77c14f0e2383b9ae98e80b0bec2bebb0e8ac7c8d5fc5b000eceef36996dc54",
       "size": 13575246,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818826302",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8407534119.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -44030,8 +44036,10 @@
       "sha256": "2fff84b20f0d78668411b27fe9db24c29916aaf3747313e76e0af6f97015d08e",
       "size": 14428750,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818826585",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8407756889.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -54664,8 +54672,10 @@
       "sha256": "34d9cd02b94788d6f16c29561a7d3c45f60b06229b511ecc2717cea3823f066c",
       "size": 16084085,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818827780",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8407969892.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -55582,8 +55592,10 @@
       "sha256": "351b06db43652a021a9775bb13a5749874050a05075f9bd1cce0ca09769d49f8",
       "size": 16121485,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818828275",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8408006129.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -76780,8 +76792,10 @@
       "sha256": "33994f23fcde0352c7184a50b24a8a95f4432095c0eca35fbaee31d519a3f5ab",
       "size": 15923785,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818827335",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8408969117.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -89148,8 +89162,10 @@
       "sha256": "29a29f9fcfada8e58bfb33795aa05bdabcfad7e76561a8155890a5e380093d91",
       "size": 17889001,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818825509",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8409108752.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -102179,8 +102195,10 @@
       "sha256": "2927df31cbcbc7d8493e7df0ae29f0aa4f822812bb9a4885ceeaa6ff1b48db44",
       "size": 12588952,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818825033",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8409257927.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -104828,8 +104846,10 @@
       "sha256": "2bb86d2679e2fd14b0231af8e8de2f1ee3bde43f69b5834c15aa6bbf83e8d4a9",
       "size": 13844061,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818825962",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8409333051.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -107477,8 +107497,10 @@
       "sha256": "306a42668ece872ef1cd8170d05e7a73d8d224a92c29e8bd62654001a2eb59b9",
       "size": 8913712,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818826968",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8409386611.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -125144,8 +125166,10 @@
       "sha256": "278fc11c817f2c01e7c733becea537188f4c942d6ececbfa9b7e3431ff292cdc",
       "size": 19783175,
       "storage": {
-        "status": "pending",
-        "type": "release"
+        "assetId": "818824140",
+        "status": "verified",
+        "type": "release",
+        "url": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/KR-8409666230.rofl"
       },
       "version": "16.19.823.0722"
     },
@@ -127802,6 +127826,7 @@
     }
   },
   "patch": "26.19",
+  "releaseManifestUrl": "https://github.com/YummiLabs/rofl-archive/releases/download/rofl-26.19/manifest.json",
   "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.19",
   "schemaVersion": 2,
   "storage": "release",
