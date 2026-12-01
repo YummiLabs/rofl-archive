@@ -163441,15 +163441,16 @@
       "totalFiles": 37
     },
     "26.21": {
-      "availableFiles": 84,
+      "availableFiles": 122,
       "manifest": "26.21/manifest.json",
       "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.21",
       "storage": "release",
       "totalFiles": 122
     },
     "26.22": {
-      "availableFiles": 0,
+      "availableFiles": 106,
       "manifest": "26.22/manifest.json",
+      "releaseUrl": "https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.22",
       "storage": "release",
       "totalFiles": 199
     },
