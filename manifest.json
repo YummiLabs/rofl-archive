@@ -370,6 +370,399 @@
       "sha256": "23a5dff51fbbffdbfd9fc67060d7cddadcc62bc081616781cd2d898c5edc0ff4",
       "size": 18136145,
       "version": "16.23.841.8428"
+    },
+    "24240d7b3c660a9593d87bc7143ad4905da4ffda4480f1ed08b267c10c0fbfa9": {
+      "filename": "KR-8481339885.rofl",
+      "game_ids": [
+        "8481339885",
+        "KR-8481339885"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8481339885",
+        "KR-8481339885"
+      ],
+      "sha256": "24240d7b3c660a9593d87bc7143ad4905da4ffda4480f1ed08b267c10c0fbfa9",
+      "size": 12986743,
+      "version": "16.23.841.8428"
+    },
+    "263a262198963cbc8d419ca6e3406afd42cbbfa7d6c618a0fa9a9df1d920e080": {
+      "filename": "KR-8474354490.rofl",
+      "game_ids": [
+        "8474354490",
+        "KR-8474354490"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8474354490",
+        "KR-8474354490"
+      ],
+      "sha256": "263a262198963cbc8d419ca6e3406afd42cbbfa7d6c618a0fa9a9df1d920e080",
+      "size": 20763222,
+      "version": "16.23.841.8428"
+    },
+    "27f5763b184edc6d00bda58d1a1af057faf1ab2ae824b6deb474fa58b1af2b3a": {
+      "filename": "KR-8478864075.rofl",
+      "game_ids": [
+        "8478864075",
+        "KR-8478864075"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8478864075",
+        "KR-8478864075"
+      ],
+      "sha256": "27f5763b184edc6d00bda58d1a1af057faf1ab2ae824b6deb474fa58b1af2b3a",
+      "size": 21063396,
+      "version": "16.23.841.8428"
+    },
+    "290e59f6f8cc6d3f420922b05bb6a3c097303882a279525837fa710929a66054": {
+      "filename": "KR-8471997029.rofl",
+      "game_ids": [
+        "8471997029"
+      ],
+      "patch": "26.23",
+      "sha256": "290e59f6f8cc6d3f420922b05bb6a3c097303882a279525837fa710929a66054",
+      "size": 20533848,
+      "version": "16.23.841.3489"
+    },
+    "2b093952eda2f670877ce59d206c42e3421dc807848c50075996a9ae5b7c3e10": {
+      "filename": "KR-8468367452.rofl",
+      "game_ids": [
+        "8468367452"
+      ],
+      "patch": "26.23",
+      "sha256": "2b093952eda2f670877ce59d206c42e3421dc807848c50075996a9ae5b7c3e10",
+      "size": 18455171,
+      "version": "16.23.840.6595"
+    },
+    "2dcb4c59658bf5e83fe6add3370eccd505369f182f880b4a117c9015098e6773": {
+      "filename": "KR-8474582218.rofl",
+      "game_ids": [
+        "8474582218",
+        "KR-8474582218"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8474582218",
+        "KR-8474582218"
+      ],
+      "sha256": "2dcb4c59658bf5e83fe6add3370eccd505369f182f880b4a117c9015098e6773",
+      "size": 7532001,
+      "version": "16.23.841.8428"
+    },
+    "2e50867e147ac2588b880dc85cf11fbba79ed5797e48262182a3ff90bdf12e3e": {
+      "filename": "KR-8468347103.rofl",
+      "game_ids": [
+        "8468347103"
+      ],
+      "patch": "26.23",
+      "sha256": "2e50867e147ac2588b880dc85cf11fbba79ed5797e48262182a3ff90bdf12e3e",
+      "size": 14692392,
+      "version": "16.23.840.6595"
+    },
+    "2f40da34c6f1511a1e5a9f06e147603ce442dadbdba73d85a189750c8fdb3544": {
+      "filename": "KR-8474632271.rofl",
+      "game_ids": [
+        "8474632271",
+        "KR-8474632271"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8474632271",
+        "KR-8474632271"
+      ],
+      "sha256": "2f40da34c6f1511a1e5a9f06e147603ce442dadbdba73d85a189750c8fdb3544",
+      "size": 18784730,
+      "version": "16.23.841.8428"
+    },
+    "30ec913e6c7b839342ab25f71ae9dd61bd714fc17bcd2dc85affbcfc29b3003a": {
+      "filename": "KR-8477006466.rofl",
+      "game_ids": [
+        "8477006466",
+        "KR-8477006466"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8477006466",
+        "KR-8477006466"
+      ],
+      "sha256": "30ec913e6c7b839342ab25f71ae9dd61bd714fc17bcd2dc85affbcfc29b3003a",
+      "size": 23655850,
+      "version": "16.23.841.8428"
+    },
+    "32cc8e27db99673ffcc02fc0bf2df5658311db62a1cd287943b210c04bd0c186": {
+      "filename": "KR-8477366745.rofl",
+      "game_ids": [
+        "8477366745",
+        "KR-8477366745"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8477366745",
+        "KR-8477366745"
+      ],
+      "sha256": "32cc8e27db99673ffcc02fc0bf2df5658311db62a1cd287943b210c04bd0c186",
+      "size": 15304134,
+      "version": "16.23.841.8428"
+    },
+    "3311e6a03f61ffd2132f0dbb9d95ec8c5c516b0678ca2acd24053ef053509121": {
+      "filename": "KR-8463764772.rofl",
+      "game_ids": [
+        "8463764772"
+      ],
+      "patch": "26.23",
+      "sha256": "3311e6a03f61ffd2132f0dbb9d95ec8c5c516b0678ca2acd24053ef053509121",
+      "size": 28205750,
+      "version": "16.23.839.6405"
+    },
+    "3392457314e1bc5a69b4fe81695c0b12eb7575401485acb4147e94b510e4602a": {
+      "filename": "KR-8478981449.rofl",
+      "game_ids": [
+        "8478981449",
+        "KR-8478981449"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8478981449",
+        "KR-8478981449"
+      ],
+      "sha256": "3392457314e1bc5a69b4fe81695c0b12eb7575401485acb4147e94b510e4602a",
+      "size": 20156690,
+      "version": "16.23.841.8428"
+    },
+    "33a87d5d88fa166548e83bb96cc987c718cf42258bc1a6ebc572c9268e24cb76": {
+      "filename": "KR-8481269085.rofl",
+      "game_ids": [
+        "8481269085",
+        "KR-8481269085"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8481269085",
+        "KR-8481269085"
+      ],
+      "sha256": "33a87d5d88fa166548e83bb96cc987c718cf42258bc1a6ebc572c9268e24cb76",
+      "size": 13330698,
+      "version": "16.23.841.8428"
+    },
+    "35ce187d218fcd4f0d40c87bd72a62afcbbc2ae1a311878ba1c3e8cd485da8ba": {
+      "filename": "KR-8481291826.rofl",
+      "game_ids": [
+        "8481291826",
+        "KR-8481291826"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8481291826",
+        "KR-8481291826"
+      ],
+      "sha256": "35ce187d218fcd4f0d40c87bd72a62afcbbc2ae1a311878ba1c3e8cd485da8ba",
+      "size": 18136394,
+      "version": "16.23.841.8428"
+    },
+    "38a8f542c33dfbc893e46d16355d05d88d2d6205b20e6cacfb0e0f3975bae06b": {
+      "filename": "KR-8473541400.rofl",
+      "game_ids": [
+        "8473541400",
+        "KR-8473541400"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8473541400",
+        "KR-8473541400"
+      ],
+      "sha256": "38a8f542c33dfbc893e46d16355d05d88d2d6205b20e6cacfb0e0f3975bae06b",
+      "size": 20836915,
+      "version": "16.23.841.8428"
+    },
+    "390ada00ac61e218af878964776000cd7a86752db4d5552cdb11efdcc2c33056": {
+      "filename": "KR-8474284283.rofl",
+      "game_ids": [
+        "8474284283",
+        "KR-8474284283"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8474284283",
+        "KR-8474284283"
+      ],
+      "sha256": "390ada00ac61e218af878964776000cd7a86752db4d5552cdb11efdcc2c33056",
+      "size": 19252028,
+      "version": "16.23.841.8428"
+    },
+    "393860f52b9dac1e5ffec510900c07412eb86d24007f58bde673d689668f62a7": {
+      "filename": "KR-8480459837.rofl",
+      "game_ids": [
+        "8480459837",
+        "KR-8480459837"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8480459837",
+        "KR-8480459837"
+      ],
+      "sha256": "393860f52b9dac1e5ffec510900c07412eb86d24007f58bde673d689668f62a7",
+      "size": 16332345,
+      "version": "16.23.841.8428"
+    },
+    "3dd434b1e2a03400c28bb906d74a4c002160945e3131ce606676026ba7eee569": {
+      "filename": "KR-8470899521.rofl",
+      "game_ids": [
+        "8470899521"
+      ],
+      "patch": "26.23",
+      "sha256": "3dd434b1e2a03400c28bb906d74a4c002160945e3131ce606676026ba7eee569",
+      "size": 15367466,
+      "version": "16.23.840.6595"
+    },
+    "3ef4c459b3686a152a60037cf655e517616fb52f339127aff9f81a23d4dbe0c3": {
+      "filename": "KR-8470939889.rofl",
+      "game_ids": [
+        "8470939889"
+      ],
+      "patch": "26.23",
+      "sha256": "3ef4c459b3686a152a60037cf655e517616fb52f339127aff9f81a23d4dbe0c3",
+      "size": 18687970,
+      "version": "16.23.840.6595"
+    },
+    "3f4b195db036ea0c8249c29437062e19ab67ccdf83ec62b21efb066e79924444": {
+      "filename": "KR-8471710799.rofl",
+      "game_ids": [
+        "8471710799"
+      ],
+      "patch": "26.23",
+      "sha256": "3f4b195db036ea0c8249c29437062e19ab67ccdf83ec62b21efb066e79924444",
+      "size": 25890243,
+      "version": "16.23.841.3489"
+    },
+    "4050da08c23a5c5768da6a2a2fa015f8d79a700315cd7db040499e963f1629fb": {
+      "filename": "KR-8472824804.rofl",
+      "game_ids": [
+        "KR-8472824804"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8472824804"
+      ],
+      "sha256": "4050da08c23a5c5768da6a2a2fa015f8d79a700315cd7db040499e963f1629fb",
+      "size": 13489075,
+      "version": "16.23.841.8428"
+    },
+    "41ad61eb14bdc1cb119e75c4195f74cab8eb6bc97a96dc8b83e8d26de05b8c11": {
+      "filename": "KR-8475507251.rofl",
+      "game_ids": [
+        "8475507251",
+        "KR-8475507251"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8475507251",
+        "KR-8475507251"
+      ],
+      "sha256": "41ad61eb14bdc1cb119e75c4195f74cab8eb6bc97a96dc8b83e8d26de05b8c11",
+      "size": 11866462,
+      "version": "16.23.841.8428"
+    },
+    "4394c965bae16f62219dace974c2c1fde6b6d10b8134d4bd274c6b63e3adb474": {
+      "filename": "KR-8478747614.rofl",
+      "game_ids": [
+        "8478747614",
+        "KR-8478747614"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8478747614",
+        "KR-8478747614"
+      ],
+      "sha256": "4394c965bae16f62219dace974c2c1fde6b6d10b8134d4bd274c6b63e3adb474",
+      "size": 6202736,
+      "version": "16.23.841.8428"
+    },
+    "44197694da821678582c7f8128ca2311d9f0ad78f5ee2937f7eae60f3592c552": {
+      "filename": "KR-8472067572.rofl",
+      "game_ids": [
+        "8472067572"
+      ],
+      "patch": "26.23",
+      "sha256": "44197694da821678582c7f8128ca2311d9f0ad78f5ee2937f7eae60f3592c552",
+      "size": 20809417,
+      "version": "16.23.841.3489"
+    },
+    "46df174b9db0b7d3844de7990aba223c9808ab4f0f2798448483b5f50cbf57fc": {
+      "filename": "KR-8476893631.rofl",
+      "game_ids": [
+        "8476893631",
+        "KR-8476893631"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8476893631",
+        "KR-8476893631"
+      ],
+      "sha256": "46df174b9db0b7d3844de7990aba223c9808ab4f0f2798448483b5f50cbf57fc",
+      "size": 12081246,
+      "version": "16.23.841.8428"
+    },
+    "46df466900075cc9d09e717ba7d2d6f463d8c7d21905602fd1a1afd8af6a5dd0": {
+      "filename": "KR-8467233994.rofl",
+      "game_ids": [
+        "8467233994"
+      ],
+      "patch": "26.23",
+      "sha256": "46df466900075cc9d09e717ba7d2d6f463d8c7d21905602fd1a1afd8af6a5dd0",
+      "size": 17856386,
+      "version": "16.23.840.6595"
+    },
+    "47b0e4fc9004d0c545bcd5e9b4696c02ed1678a8a7c8eee99788cc02d715108d": {
+      "filename": "KR-8474108173.rofl",
+      "game_ids": [
+        "8474108173",
+        "KR-8474108173"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8474108173",
+        "KR-8474108173"
+      ],
+      "sha256": "47b0e4fc9004d0c545bcd5e9b4696c02ed1678a8a7c8eee99788cc02d715108d",
+      "size": 18865196,
+      "version": "16.23.841.8428"
+    },
+    "47df8d90254f4b363fc9b80122cc723939521611b3358dd1dffa9f973c64d461": {
+      "filename": "KR-8480445577.rofl",
+      "game_ids": [
+        "8480445577",
+        "KR-8480445577"
+      ],
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8480445577",
+        "KR-8480445577"
+      ],
+      "sha256": "47df8d90254f4b363fc9b80122cc723939521611b3358dd1dffa9f973c64d461",
+      "size": 16129744,
+      "version": "16.23.841.8428"
+    },
+    "483f580c0068aa77169673ebdf6c7289eeb0b61ee9763377fba0f26da92919e2": {
+      "filename": "KR-8472869090.rofl",
+      "game_ids": [
+        "8472869090"
+      ],
+      "patch": "26.23",
+      "sha256": "483f580c0068aa77169673ebdf6c7289eeb0b61ee9763377fba0f26da92919e2",
+      "size": 21095685,
+      "version": "16.23.841.8428"
+    },
+    "4974ac8654ef4f8e27a65095a2211f50b81923acbff43d65beacc76a4de1c131": {
+      "filename": "KR-8464507585.rofl",
+      "game_ids": [
+        "8464507585"
+      ],
+      "patch": "26.23",
+      "sha256": "4974ac8654ef4f8e27a65095a2211f50b81923acbff43d65beacc76a4de1c131",
+      "size": 13812954,
+      "version": "16.23.839.9929"
     }
   }
 }
