@@ -1,5 +1,5 @@
 {
-  "availableFiles": 384,
+  "availableFiles": 385,
   "files": {
     "KR-8463703238.rofl": {
       "filename": "KR-8463703238.rofl",
@@ -328487,10 +328487,399 @@
         "url": "https://github.com/YummiLabs/rofl-archive/blob/main/26.23/KR-8493050599.rofl"
       },
       "version": "16.23.841.8428"
+    },
+    "KR-8493110708.rofl": {
+      "filename": "KR-8493110708.rofl",
+      "game_ids": [
+        "8493110708",
+        "KR-8493110708"
+      ],
+      "metadata": {
+        "clientVersion": "16.23.841.8428",
+        "formatVersion": 2,
+        "gameLengthMs": 626132,
+        "gameMode": "augment_aram",
+        "gameModeSource": "inferred_from_stats",
+        "gzipWrapped": false,
+        "headerBytes": 29,
+        "lastGameChunkId": 23,
+        "lastKeyFrameId": 11,
+        "metadataBytes": 39976,
+        "metadataStatus": "available",
+        "participantCount": 4,
+        "participants": [
+          {
+            "assists": 5,
+            "augments": [
+              3129,
+              1401,
+              0,
+              0,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 44,
+            "champion": "XinZhao",
+            "damageDealt": 45676,
+            "damageMitigated": 12383,
+            "damageTaken": 18033,
+            "damageToChampions": 7659,
+            "damageToObjectives": 6019,
+            "damageToTurrets": 6019,
+            "deaths": 3,
+            "doubleKills": 0,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 10961,
+            "goldEarned": 9787,
+            "goldSpent": 7400,
+            "heal": 11434,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 0,
+            "items": [
+              2031,
+              3087,
+              3065,
+              3111,
+              0,
+              0,
+              220013
+            ],
+            "kills": 2,
+            "laneCs": 46,
+            "level": 13,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              27,
+              26,
+              0,
+              4
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 100,
+            "timeCcingOthers": 9,
+            "timePlayed": 626,
+            "timeSpentDead": 54,
+            "tripleKills": 0,
+            "turretsKilled": 2,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": true
+          },
+          {
+            "assists": 2,
+            "augments": [
+              2083,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 35,
+            "champion": "Shaco",
+            "damageDealt": 17048,
+            "damageMitigated": 2377,
+            "damageTaken": 4033,
+            "damageToChampions": 2840,
+            "damageToObjectives": 2066,
+            "damageToTurrets": 2066,
+            "deaths": 1,
+            "doubleKills": 0,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 10681,
+            "goldEarned": 9234,
+            "goldSpent": 3350,
+            "heal": 358,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 1,
+            "items": [
+              6676,
+              1036,
+              0,
+              0,
+              0,
+              0,
+              220013
+            ],
+            "kills": 5,
+            "laneCs": 20,
+            "level": 13,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              21,
+              10,
+              8,
+              8
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 100,
+            "timeCcingOthers": 6,
+            "timePlayed": 626,
+            "timeSpentDead": 17,
+            "tripleKills": 0,
+            "turretsKilled": 0,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": true
+          },
+          {
+            "assists": 6,
+            "augments": [
+              3078,
+              2116,
+              1136,
+              0,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 55,
+            "champion": "Maokai",
+            "damageDealt": 11437,
+            "damageMitigated": 6335,
+            "damageTaken": 10310,
+            "damageToChampions": 4907,
+            "damageToObjectives": 1604,
+            "damageToTurrets": 1604,
+            "deaths": 3,
+            "doubleKills": 0,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 9586,
+            "goldEarned": 9085,
+            "goldSpent": 6500,
+            "heal": 3256,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 2,
+            "items": [
+              3119,
+              3047,
+              2003,
+              2502,
+              0,
+              0,
+              220013
+            ],
+            "kills": 1,
+            "laneCs": 9,
+            "level": 12,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              22,
+              16,
+              13,
+              3
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 100,
+            "timeCcingOthers": 20,
+            "timePlayed": 626,
+            "timeSpentDead": 62,
+            "tripleKills": 0,
+            "turretsKilled": 2,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": true
+          },
+          {
+            "assists": 0,
+            "augments": [
+              1238,
+              2065,
+              1214,
+              0,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 35,
+            "champion": "Jax",
+            "damageDealt": 34346,
+            "damageMitigated": 13703,
+            "damageTaken": 18118,
+            "damageToChampions": 17897,
+            "damageToObjectives": 0,
+            "damageToTurrets": 0,
+            "deaths": 8,
+            "doubleKills": 1,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 11574,
+            "goldEarned": 9354,
+            "goldSpent": 8760,
+            "heal": 1509,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 3,
+            "items": [
+              2510,
+              4646,
+              3020,
+              3108,
+              1052,
+              1028,
+              0
+            ],
+            "kills": 7,
+            "laneCs": 27,
+            "level": 14,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              30,
+              44,
+              15,
+              4
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 200,
+            "timeCcingOthers": 24,
+            "timePlayed": 626,
+            "timeSpentDead": 176,
+            "tripleKills": 0,
+            "turretsKilled": 0,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": false
+          }
+        ],
+        "protocolDigest": "8bbfcd5af2bc92db",
+        "teams": {
+          "100": {
+            "assists": 13,
+            "deaths": 7,
+            "goldEarned": 28106,
+            "kills": 8,
+            "participantCount": 3,
+            "win": true
+          },
+          "200": {
+            "assists": 0,
+            "deaths": 8,
+            "goldEarned": 9354,
+            "kills": 7,
+            "participantCount": 1,
+            "win": false
+          }
+        },
+        "uncompressedSize": 2046693
+      },
+      "patch": "26.23",
+      "regional_ids": [
+        "KR-8493110708",
+        "KR-8493110708"
+      ],
+      "sha256": "d49f7d33596649d2d19304ce92310ef5df1177c77658d1d5022db7db9251e5e6",
+      "size": 2046693,
+      "storage": {
+        "path": "26.23/KR-8493110708.rofl",
+        "status": "available",
+        "type": "git",
+        "url": "https://github.com/YummiLabs/rofl-archive/blob/main/26.23/KR-8493110708.rofl"
+      },
+      "version": "16.23.841.8428"
     }
   },
   "patch": "26.23",
   "schemaVersion": 2,
   "storage": "git",
-  "totalFiles": 384
+  "totalFiles": 385
 }
