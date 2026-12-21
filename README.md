@@ -2,13 +2,13 @@
 
 League of Legends replay files (.rofl), organized by patch for replay analysis and research.
 
-**Active patch:** 26.24 · **Available:** 1,288 / 1,288 replays
+**Active patch:** 26.24 · **Available:** 1,289 / 1,289 replays
 
 ## Patches
 
 | Patch | Available / Total | Storage |
 | --- | ---: | --- |
-| [26.24](26.24/manifest.json) | 373 / 373 | Git |
+| [26.24](26.24/manifest.json) | 374 / 374 | Git |
 | [26.23](26.23/manifest.json) | 410 / 410 | [Release](https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.23) |
 | [26.22](26.22/manifest.json) | 199 / 199 | [Release](https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.22) |
 | [26.21](26.21/manifest.json) | 122 / 122 | [Release](https://github.com/YummiLabs/rofl-archive/releases/tag/rofl-26.21) |
