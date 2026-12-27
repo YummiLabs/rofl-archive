@@ -1,5 +1,5 @@
 {
-  "availableFiles": 553,
+  "availableFiles": 554,
   "files": {
     "KR-8494749091.rofl": {
       "filename": "KR-8494749091.rofl",
@@ -458485,10 +458485,49 @@
         "url": "https://github.com/YummiLabs/rofl-archive/blob/main/26.24/KR-8525716061.rofl"
       },
       "version": "16.24.846.9498"
+    },
+    "KR-8525730136.rofl": {
+      "filename": "KR-8525730136.rofl",
+      "game_ids": [
+        "8525730136",
+        "KR-8525730136"
+      ],
+      "metadata": {
+        "clientVersion": "16.24.846.9498",
+        "formatVersion": 2,
+        "gameLengthMs": 217375,
+        "gameMode": "unknown",
+        "gameModeSource": "inferred_from_stats",
+        "gzipWrapped": false,
+        "headerBytes": 29,
+        "lastGameChunkId": 14,
+        "lastKeyFrameId": 6,
+        "metadataBytes": 78,
+        "metadataStatus": "available",
+        "participantCount": 0,
+        "participants": [],
+        "protocolDigest": "952a718771a32af8",
+        "teams": {},
+        "uncompressedSize": 1595716
+      },
+      "patch": "26.24",
+      "regional_ids": [
+        "KR-8525730136",
+        "KR-8525730136"
+      ],
+      "sha256": "4e1a20c0eb54c5296cc7161c19e9b6a2c96e578b89f58fa7a33f530473b5555e",
+      "size": 1595716,
+      "storage": {
+        "path": "26.24/KR-8525730136.rofl",
+        "status": "available",
+        "type": "git",
+        "url": "https://github.com/YummiLabs/rofl-archive/blob/main/26.24/KR-8525730136.rofl"
+      },
+      "version": "16.24.846.9498"
     }
   },
   "patch": "26.24",
   "schemaVersion": 2,
   "storage": "git",
-  "totalFiles": 553
+  "totalFiles": 554
 }
