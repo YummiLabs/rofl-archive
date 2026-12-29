@@ -523263,6 +523263,389 @@
       "sha256": "1ce9d85e47341479142e13c353913e99a25a947dba13620e0ebcbcbb3e9b1644",
       "size": 14299040,
       "version": "16.24.846.9498"
+    },
+    "KR-8528524997.rofl": {
+      "filename": "KR-8528524997.rofl",
+      "game_ids": [
+        "8528524997",
+        "KR-8528524997"
+      ],
+      "metadata": {
+        "clientVersion": "16.24.846.9498",
+        "formatVersion": 2,
+        "gameLengthMs": 1131231,
+        "gameMode": "augment_aram",
+        "gameModeSource": "inferred_from_stats",
+        "gzipWrapped": false,
+        "headerBytes": 29,
+        "lastGameChunkId": 379,
+        "lastKeyFrameId": 19,
+        "metadataBytes": 40056,
+        "metadataStatus": "available",
+        "participantCount": 4,
+        "participants": [
+          {
+            "assists": 4,
+            "augments": [
+              1373,
+              2018,
+              1072,
+              1098,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 275,
+            "champion": "Ashe",
+            "damageDealt": 53943,
+            "damageMitigated": 13296,
+            "damageTaken": 29732,
+            "damageToChampions": 14337,
+            "damageToObjectives": 144,
+            "damageToTurrets": 144,
+            "deaths": 12,
+            "doubleKills": 1,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 24954,
+            "goldEarned": 15319,
+            "goldSpent": 15230,
+            "heal": 6496,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 0,
+            "items": [
+              3118,
+              3006,
+              3115,
+              2512,
+              3046,
+              1043,
+              220013
+            ],
+            "kills": 6,
+            "laneCs": 38,
+            "level": 18,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              13,
+              64,
+              6,
+              25
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              13,
+              4
+            ],
+            "team": 100,
+            "timeCcingOthers": 66,
+            "timePlayed": 1131,
+            "timeSpentDead": 301,
+            "tripleKills": 0,
+            "turretsKilled": 0,
+            "visionScore": 1,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": false
+          },
+          {
+            "assists": 3,
+            "augments": [
+              3081,
+              1315,
+              1063,
+              2078,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 232,
+            "champion": "Maokai",
+            "damageDealt": 101794,
+            "damageMitigated": 120174,
+            "damageTaken": 42246,
+            "damageToChampions": 30369,
+            "damageToObjectives": 233,
+            "damageToTurrets": 233,
+            "deaths": 5,
+            "doubleKills": 1,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 27807,
+            "goldEarned": 16313,
+            "goldSpent": 17100,
+            "heal": 24757,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 1,
+            "items": [
+              2502,
+              3111,
+              2504,
+              3065,
+              6665,
+              6660,
+              220013
+            ],
+            "kills": 7,
+            "laneCs": 67,
+            "level": 18,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              102,
+              55,
+              31,
+              9
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 100,
+            "timeCcingOthers": 116,
+            "timePlayed": 1131,
+            "timeSpentDead": 134,
+            "tripleKills": 0,
+            "turretsKilled": 0,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": false
+          },
+          {
+            "assists": 8,
+            "augments": [
+              1149,
+              3264,
+              1403,
+              1116,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 148,
+            "champion": "Thresh",
+            "damageDealt": 19836,
+            "damageMitigated": 53815,
+            "damageTaken": 27347,
+            "damageToChampions": 11376,
+            "damageToObjectives": 115,
+            "damageToTurrets": 115,
+            "deaths": 4,
+            "doubleKills": 0,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 24861,
+            "goldEarned": 14842,
+            "goldSpent": 11150,
+            "heal": 4626,
+            "healOnTeammates": 0,
+            "heraldKills": 0,
+            "index": 2,
+            "items": [
+              2051,
+              4401,
+              1028,
+              2504,
+              3065,
+              3111,
+              220013
+            ],
+            "kills": 2,
+            "laneCs": 5,
+            "level": 18,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 1918,
+            "spellCasts": [
+              34,
+              18,
+              33,
+              8
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              14,
+              4
+            ],
+            "team": 200,
+            "timeCcingOthers": 48,
+            "timePlayed": 1131,
+            "timeSpentDead": 125,
+            "tripleKills": 0,
+            "turretsKilled": 0,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": true
+          },
+          {
+            "assists": 2,
+            "augments": [
+              1211,
+              3055,
+              1068,
+              3039,
+              0,
+              0
+            ],
+            "baronKills": 0,
+            "ccToChampions": 57,
+            "champion": "Irelia",
+            "damageDealt": 214115,
+            "damageMitigated": 46765,
+            "damageTaken": 41298,
+            "damageToChampions": 46814,
+            "damageToObjectives": 7734,
+            "damageToTurrets": 7734,
+            "deaths": 9,
+            "doubleKills": 1,
+            "dragonKills": 0,
+            "elderDragonKills": 0,
+            "experience": 30328,
+            "goldEarned": 19918,
+            "goldSpent": 14900,
+            "heal": 16962,
+            "healOnTeammates": 1295,
+            "heraldKills": 0,
+            "index": 3,
+            "items": [
+              4633,
+              3165,
+              4005,
+              3118,
+              6655,
+              3020,
+              220013
+            ],
+            "kills": 14,
+            "laneCs": 182,
+            "level": 18,
+            "neutralCs": 0,
+            "pentaKills": 0,
+            "placement": 0,
+            "position": "Invalid",
+            "quadraKills": 0,
+            "runes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "shieldOnTeammates": 0,
+            "spellCasts": [
+              175,
+              48,
+              182,
+              15
+            ],
+            "statPerks": [
+              0,
+              0,
+              0
+            ],
+            "subteam": 0,
+            "summonerSpells": [
+              32,
+              4
+            ],
+            "team": 200,
+            "timeCcingOthers": 45,
+            "timePlayed": 1131,
+            "timeSpentDead": 257,
+            "tripleKills": 0,
+            "turretsKilled": 3,
+            "visionScore": 0,
+            "wardsKilled": 0,
+            "wardsPlaced": 0,
+            "win": true
+          }
+        ],
+        "protocolDigest": "952a718771a32af8",
+        "teams": {
+          "100": {
+            "assists": 7,
+            "deaths": 17,
+            "goldEarned": 31632,
+            "kills": 13,
+            "participantCount": 2,
+            "win": false
+          },
+          "200": {
+            "assists": 10,
+            "deaths": 13,
+            "goldEarned": 34760,
+            "kills": 16,
+            "participantCount": 2,
+            "win": true
+          }
+        },
+        "uncompressedSize": 5334181
+      },
+      "patch": "26.24",
+      "regional_ids": [
+        "KR-8528524997",
+        "KR-8528524997"
+      ],
+      "sha256": "a2fb5c86f2f57da3509ad905ced195b62e595c6ca88830fad8601dddbb04b345",
+      "size": 5334181,
+      "version": "16.24.846.9498"
     }
   },
   "patches": {
@@ -523320,10 +523703,10 @@
       "totalFiles": 410
     },
     "26.24": {
-      "availableFiles": 639,
+      "availableFiles": 640,
       "manifest": "26.24/manifest.json",
       "storage": "git",
-      "totalFiles": 639
+      "totalFiles": 640
     }
   },
   "schemaVersion": 2
