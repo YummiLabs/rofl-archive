@@ -602251,6 +602251,39 @@
       "sha256": "5c2bf2dcacb676be14f50fc2e908e6736805239c4bbfaae60756071f558afc91",
       "size": 79816,
       "version": "16.24.846.9498"
+    },
+    "KR-8532992933.rofl": {
+      "filename": "KR-8532992933.rofl",
+      "game_ids": [
+        "8532992933",
+        "KR-8532992933"
+      ],
+      "metadata": {
+        "clientVersion": "16.24.846.9498",
+        "formatVersion": 2,
+        "gameLengthMs": 248520,
+        "gameMode": "unknown",
+        "gameModeSource": "inferred_from_stats",
+        "gzipWrapped": false,
+        "headerBytes": 29,
+        "lastGameChunkId": 85,
+        "lastKeyFrameId": 5,
+        "metadataBytes": 78,
+        "metadataStatus": "available",
+        "participantCount": 0,
+        "participants": [],
+        "protocolDigest": "952a718771a32af8",
+        "teams": {},
+        "uncompressedSize": 655422
+      },
+      "patch": "26.24",
+      "regional_ids": [
+        "KR-8532992933",
+        "KR-8532992933"
+      ],
+      "sha256": "fda9511267c53ec97eb9e6b76a0c835c7a25b00c9b860d086b7ed0ceccc76217",
+      "size": 655422,
+      "version": "16.24.846.9498"
     }
   },
   "patches": {
@@ -602308,10 +602341,10 @@
       "totalFiles": 410
     },
     "26.24": {
-      "availableFiles": 740,
+      "availableFiles": 741,
       "manifest": "26.24/manifest.json",
       "storage": "git",
-      "totalFiles": 740
+      "totalFiles": 741
     }
   },
   "schemaVersion": 2
